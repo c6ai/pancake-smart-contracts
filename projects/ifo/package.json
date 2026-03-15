@@ -16,6 +16,6 @@
     "pancake-cake-vault": "1.0.0"
   },
   "devDependencies": {
-    "@openzeppelin/contracts": "^3.2.0"
+    "@openzeppelin/contracts": "^4.9.6"
   }
 }
